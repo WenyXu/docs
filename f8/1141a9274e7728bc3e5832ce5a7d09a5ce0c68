@@ -1,0 +1,25 @@
+docs/enterprise/autopilot/auto-repartition.md
+  s_5a35534c9e6de0::t_90521fa48e8f53 46,50,57-58,62,65-69,103,119-124,129,154-155
+docs/enterprise/autopilot/overview.md
+  s_5a35534c9e6de0::t_391f725b3c163e 86-88
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/autopilot/auto-repartition.md
+  s_5a35534c9e6de0::t_cafdf88fbf40c9 46,50,57-58,62,65-69,103,119-124,129,154-155
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/autopilot/overview.md
+  s_5a35534c9e6de0::t_21a2320bb31bcc 86-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f81141a9274e7728bc3e5832ce5a7d09a5ce0c68",
+  "prompts": {},
+  "sessions": {
+    "s_5a35534c9e6de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25478-1796-78d0-a315-327bfcd7579d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
