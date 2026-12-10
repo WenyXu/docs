@@ -1,0 +1,21 @@
+docs/enterprise/autopilot/overview.md
+  s_5a35534c9e6de0::t_ce60c772b20176 56,87-89
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/autopilot/overview.md
+  s_5a35534c9e6de0::t_af28351ff4fa07 56,87-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "22b187daeb69a53e72eb15f3174ece8409ff7616",
+  "prompts": {},
+  "sessions": {
+    "s_5a35534c9e6de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25478-1796-78d0-a315-327bfcd7579d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
