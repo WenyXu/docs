@@ -1,0 +1,21 @@
+docs/user-guide/deployments-administration/maintenance/drain-datanode.md
+  s_5a35534c9e6de0::t_8c4a3a08706764 61-62
+i18n/zh/docusaurus-plugin-content-docs/current/user-guide/deployments-administration/maintenance/drain-datanode.md
+  s_5a35534c9e6de0::t_0b729dff9fff38 61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bb62721d09774500e34637feeab2d1e54e7c01ce",
+  "prompts": {},
+  "sessions": {
+    "s_5a35534c9e6de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25478-1796-78d0-a315-327bfcd7579d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
