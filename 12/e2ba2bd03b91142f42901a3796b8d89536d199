@@ -1,0 +1,23 @@
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/deployments-administration/deploy-on-kubernetes/remote-compaction.md
+  s_17057bba187655::t_1f5d9402080d0c 119-124,126-127
+  s_17057bba187655::t_5f4aea67a3a13a 125,128
+docs/enterprise/deployments-administration/deploy-on-kubernetes/remote-compaction.md
+  s_17057bba187655::t_5f4aea67a3a13a 125,128
+  s_17057bba187655::t_1f5d9402080d0c 119-124,126-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "12e2ba2bd03b91142f42901a3796b8d89536d199",
+  "prompts": {},
+  "sessions": {
+    "s_17057bba187655": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c56d-fbcd-75c2-86d2-c4b3f17c03dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
