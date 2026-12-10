@@ -1,0 +1,21 @@
+docs/enterprise/deployments-administration/deploy-on-kubernetes/remote-compaction.md
+  s_ac91e53ba21275::t_22f3d316b34f37 10
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/deployments-administration/deploy-on-kubernetes/remote-compaction.md
+  s_ac91e53ba21275::t_3a589674530bbc 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "40622b2d49114a456d31b055235438d5fbecc202",
+  "prompts": {},
+  "sessions": {
+    "s_ac91e53ba21275": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25edb-b05a-7701-8e19-1240ab164c52",
+        "model": "unknown"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
