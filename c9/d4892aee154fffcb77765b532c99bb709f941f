@@ -1,0 +1,21 @@
+docs/enterprise/autopilot/auto-repartition.md
+  s_5a35534c9e6de0::t_12ed9fabee099f 38-40
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/autopilot/auto-repartition.md
+  s_5a35534c9e6de0::t_b61b9095b8acd7 38-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c9d4892aee154fffcb77765b532c99bb709f941f",
+  "prompts": {},
+  "sessions": {
+    "s_5a35534c9e6de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25478-1796-78d0-a315-327bfcd7579d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
