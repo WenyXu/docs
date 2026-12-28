@@ -1,0 +1,33 @@
+docs/enterprise/autopilot/auto-repartition.md
+  s_2b55cb03a94813::t_63db72a6679965 22
+docs/user-guide/deployments-administration/manage-data/repartition.md
+  s_2b55cb03a94813::t_6338fcfc17348c 14-15
+i18n/zh/docusaurus-plugin-content-docs/current/enterprise/autopilot/auto-repartition.md
+  s_2b55cb03a94813::t_253fee83d0e68a 22
+i18n/zh/docusaurus-plugin-content-docs/current/user-guide/deployments-administration/manage-data/repartition.md
+  s_2b55cb03a94813::t_1e135f50a3ad48 13-14
+i18n/zh/docusaurus-plugin-content-docs/version-1.4/enterprise/autopilot/auto-repartition.md
+  s_2b55cb03a94813::t_9b31ca80d03226 22
+i18n/zh/docusaurus-plugin-content-docs/version-1.4/user-guide/deployments-administration/manage-data/repartition.md
+  s_2b55cb03a94813::t_3405f8094fdef4 13-14
+versioned_docs/version-1.4/enterprise/autopilot/auto-repartition.md
+  s_2b55cb03a94813::t_be3e3ebb8654ab 22
+versioned_docs/version-1.4/user-guide/deployments-administration/manage-data/repartition.md
+  s_2b55cb03a94813::t_ff9221722e7dbe 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5dceb80a8a86051af04a9637515d10051228372c",
+  "prompts": {},
+  "sessions": {
+    "s_2b55cb03a94813": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba8e-6aed-7510-9529-13688365c937",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
